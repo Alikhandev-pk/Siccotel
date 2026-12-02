@@ -131,9 +131,7 @@ function ActivitySection({ activity, index, links }: { activity: ServiceActivity
                 )}
               </div>
             )}
-            <figcaption className="mt-2 text-sm text-muted">
-              {activity.id === "retail" ? "E-commerce & corporate clients, as listed by Siccotel." : visual.caption}
-            </figcaption>
+            {visual.caption && <figcaption className="mt-2 text-sm text-muted">{visual.caption}</figcaption>}
           </figure>
         </Reveal>
       </div>

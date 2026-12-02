@@ -144,14 +144,14 @@ const businessCardImages = {
 };
 
 const servicePhotos = {
-  distribution: { image: img(zteShanghaiVisit, "Seven people giving a thumbs-up in the lobby of the ZTE Shanghai R&D Center"), caption: "At the ZTE Shanghai R&D Center." },
-  manufacturing: { image: img(aura2, "HMD Aura 2 smartphone in teal"), caption: "HMD Aura 2, featured by Siccotel Telecom." },
+  distribution: { image: img(zteShanghaiVisit, "Seven people giving a thumbs-up in the lobby of the ZTE Shanghai R&D Center"), caption: "" },
+  manufacturing: { image: img(aura2, "HMD Aura 2 smartphone in teal"), caption: "" },
   retail: {
     image: img(
       ecommerceClientsArt,
       "Logos of e-commerce clients: Ufone, Alfamall, Standard Chartered, Daraz, JazzCash, PriceOye, Faysal Bank, Meezan Bank, foodpanda, Bykea, easypaisa and Kistpay",
     ),
-    caption: "E-commerce clients, as listed by Siccotel.",
+    caption: "",
   },
 };
 
@@ -317,8 +317,8 @@ export const defaultDocs: DocMap = {
       ],
     },
     photos: [
-      { image: img(assemblyLine, "Workers in white caps and coats at the benches of a mobile phone assembly line, under a Pakistan flag"), caption: "Assembly operations at Siccotel Telecom." },
-      { image: img(factoryExterior, "Siccotel Telecom factory exterior with Siccotel signage"), caption: "The Siccotel Telecom facility in Karachi." },
+      { image: img(assemblyLine, "Workers in white caps and coats at the benches of a mobile phone assembly line, under a Pakistan flag"), caption: "" },
+      { image: img(factoryExterior, "Siccotel Telecom factory exterior with Siccotel signage"), caption: "" },
     ],
     chain: {
       eyebrow: "How it fits together",
