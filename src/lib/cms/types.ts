@@ -58,7 +58,7 @@ export type Article = {
   summary: string;
   /**
    * Plain text. Blank lines separate paragraphs; lines starting "- " form a list;
-   * a paragraph starting "> " is a quotation.
+   * a paragraph starting "## " is a heading and one starting "> " a quotation.
    */
   body: string;
   cover: CmsImage | null;

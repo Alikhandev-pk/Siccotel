@@ -12,7 +12,7 @@ export const company = {
   city: "Karachi",
   country: "Pakistan",
   shortDescription:
-    "Siccotel is Pakistan’s Largest Smartphones Distribution, Manufacturing & Retailers House ,Serving Pakistan through a nation wide network of",
+    "Siccotel Group is one of the largest Smartphone Distributors, Manufacturers and Retailers in Pakistan.",
 } as const;
 
 /** The header top bar's phone number, as the client requested on 14 November 2026. */
@@ -92,16 +92,18 @@ export const coreValues = [
 ] as const;
 
 export const aboutIntro = [
-  "Siccotel was established in Karachi in 2001 to give customers high-quality products backed by first-rate customer care. Today it is one of Pakistan’s largest smartphone distributors, manufacturers and retailers, with roots that run deep in the country’s retail market.",
-  "The company works as a strategic growth partner to world-renowned brands such as Infinix, itel, Tecno, Nokia, Samsung and realme, and as an Authorized Reseller partner for Apple. Along the way, Siccotel also launched its own mobile phone brand, HIQO.",
-  "As digital technology evolved and the market diversified, Siccotel moved into local manufacturing, setting up Siccotel Telecom (Pvt) Ltd to assemble mobile phones for different brands.",
+  "Siccotel was established in 2001 with the aim of providing its customers with high-quality products and top-notch customer care services.",
+  "We operate as the official strategic and growth partners for several world-renowned brands, including Infinix, itel, TECNO, Nokia, Samsung, Apple (Authorized Reseller Partner), Realme, and others. Siccotel has also launched its own mobile phone brand, HIQO, in Pakistan.",
+  "Over the years, digital technology has evolved significantly, creating opportunities to offer a diverse range of solutions and expand into new business segments.",
+  "After years of hard work, market research, and analysis, Siccotel has decided to venture into local manufacturing. To achieve this vision, we have established Siccotel Telecom (Pvt.) Ltd., which focuses on assembling mobile phones for various brands.",
+  "With a long-term vision to expand into the local manufacturing of a wide range of products, including accessories, LED TVs, and other consumer electronics, Siccotel aims to become a global exporter of locally manufactured products.",
 ] as const;
 
 export const presenceText =
   "Siccotel recognises that access to technology is essential for a better, more digitally literate Pakistan, and has worked to bring affordable technology to every household in the country. Vertical and backward integration — from importing and assembly to distribution and after-sales — supports the company’s vision of putting Pakistan on the global technology map.";
 
 export const growthText =
-  "Siccotel is a customer-centric business that wants to make technology easier to access. It manages execution end to end — from imports through to the final sale — with a firm focus on high-quality products and customer care.";
+  "Siccotel is a customer-centric business that wants to make technology easier to access. It manages execution end to end from imports through to the final sale with a firm focus on high-quality products and customer care.";
 
 export const futurePlans =
   "Siccotel Telecom was set up with a plan to diversify into local manufacturing of further products, including accessories and LED TVs, with the long-term objective of exporting globally.";

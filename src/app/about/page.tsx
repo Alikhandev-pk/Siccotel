@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "About Us",
   description:
-    "Established in Karachi in 2001, Siccotel grew from retail into one of Pakistan’s largest smartphone distributors and manufacturers. Our history, mission and values.",
+    "Established in 2001, Siccotel is one of Pakistan’s largest smartphone distributors, manufacturers and retailers. Our history, mission and values.",
   path: "/about",
 });
 
@@ -44,7 +44,8 @@ export default async function AboutPage() {
             {doc.photos.filter((p) => p.image?.src).map((photo, i) => (
               <Reveal key={photo.image.src} delay={i * 100}>
                 <figure>
-                  <div className="relative aspect-[3/2] overflow-hidden rounded-[4px] border border-line">
+                  {/* Wide group photos keep their own shape, so nobody at the edges is cropped; taller ones are cut to 3:2. */}
+                  <div className="relative overflow-hidden rounded-[4px] border border-line" style={{ aspectRatio: Math.max(3 / 2, photo.image.width / photo.image.height) }}>
                     <Image {...fillProps(photo.image)} alt={photo.image.alt} sizes="(min-width: 1024px) 470px, 100vw" className="object-cover" />
                   </div>
                   {photo.caption && <figcaption className="mt-2 text-sm text-muted">{photo.caption}</figcaption>}

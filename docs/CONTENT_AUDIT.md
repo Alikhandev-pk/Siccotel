@@ -36,6 +36,20 @@ The history below explains why the numbers were held back until then. Siccotel's
 
 ---
 
+## Client Content Changes (2 December 2026)
+
+The client asked for these changes. Where they differ from the checklist above, these apply:
+
+- **SiccoCare** is now shown as **Alphacare** across the site. Its links are unchanged.
+- **ZTE nubia** is listed under “Distribution” on the Partners page, without “Exclusive distributor & strategic partner” or the 2025 announcement line. The journey timeline and the Partners introduction were aligned. ZTE nubia news articles keep the wording the client supplied.
+- **Siccotel Telecom partners:** ZTE nubia replaces Deploy (Assembly, Partners and Services pages).
+- **Text:** the homepage introduction (the Karachi 2001 line was removed), the About introduction, the footer description and the homepage logo strip heading.
+- **Photos:** About, Services (Distribution) and the Chairman’s message use client-supplied files: `about-us.png`, `service.png` and `ceo.png`. The Assembly page uses the homepage assembly-line photo.
+- **News:** the client supplied 17 Word documents. Ten replace the text of existing articles (titles, excerpts and bodies; photos unchanged) and seven are new. Excerpts and event labels of the seven new ones were written from their text. Only the ZTE Shanghai article has a photo; the others await photos.
+- **Removed:** the Services page client name list, the Partners page start-year footnote and the Apple note.
+
+---
+
 ## Retail & E-Commerce Asset & Link Verification
 
 Source: `https://siccotel.com/our-ecommerce-clients/`, heading "Our Ecommerce Client", artwork `wp-content/uploads/2024/02/Mask-group-1.png` (same image as `public/assets/website/ecommerce-clients.png`). The page gives **no relationship detail beyond "e-commerce client"**, so the site claims nothing more. Individual logos in `public/assets/logos/` are crops of that official artwork.

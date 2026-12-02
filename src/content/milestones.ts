@@ -115,7 +115,7 @@ export const milestones: Milestone[] = [
   {
     period: "2025",
     title: "HMD and ZTE nubia",
-    description: "HMD distribution begins, and Siccotel becomes ZTE nubia’s exclusive distributor and strategic partner.",
+    description: "HMD distribution begins, and Siccotel becomes a ZTE nubia distributor.",
     highlight: true,
     brands: [
       { name: "HMD", logo: hmd, title: "HMD Distribution" },

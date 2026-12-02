@@ -72,6 +72,7 @@ export function ArticleView({ article, more }: { article: Published<Article>; mo
           <div className="mx-auto max-w-2xl space-y-4 text-base leading-[1.7] text-ink-soft sm:space-y-6 sm:text-lg sm:leading-[1.75]">
             {parseBody(article.body ?? "").map((block, i) => {
               if ("text" in block) return <p key={i}>{block.text}</p>;
+              if ("heading" in block) return <h2 key={i} className="pt-2 text-xl leading-snug font-semibold text-ink sm:pt-4 sm:text-2xl">{block.heading}</h2>;
               if ("list" in block)
                 return (
                   <ul key={i} className="space-y-2 pl-5 marker:text-accent [list-style:square]">

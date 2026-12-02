@@ -50,7 +50,7 @@ export default async function ContactPage() {
           </div>
 
           <aside aria-labelledby="details-title" className="lg:col-span-5">
-            <div className="rounded-[4px] border border-line bg-stone p-4 sm:p-8 lg:sticky lg:top-28">
+            <div className="rounded-[4px] border border-line bg-stone p-4 sm:p-8">
               <h2 id="details-title" className="text-2xl font-semibold">
                 {doc.detailsTitle}
               </h2>

@@ -21,8 +21,7 @@ import { afterSales, businessActivities } from "@/content/business";
 import type { Article, Banner, CmsImage, DocMap, Product } from "./types";
 
 const telecomLogoLight = asset("logos/siccotel-telecom-logo-light.png");
-const chairman = asset("website/siccotel-telecom-chairmans-message.jpg");
-const assemblyFloor = asset("website/siccotel-telecom-assembly-floor.jpg");
+const chairman = asset("website/ceo.png");
 const factoryExterior = asset("website/siccotel-telecom-factory-exterior.jpg");
 const distributionThumbsUp = asset("website/distribution-trade-show-thumbs-up-enhanced.jpg");
 const retailSmartphones = asset("website/retail-ecommerce-smartphones.png");
@@ -30,8 +29,8 @@ const assemblyLine = asset("website/assembly-line-workers.jpg");
 const outlinedMap = asset("website/pakistan-regional-map-outlined.png");
 const ecommerceClientsArt = asset("website/ecommerce-clients.png");
 const hmdMeeting = asset("articles/hmd-global-meeting-china.jpg");
-const partnershipCeremony = asset("articles/zte-nubia-partnership-ceremony.jpg");
-const partnershipSigning = asset("articles/zte-nubia-partnership-signing.jpg");
+const zteShanghaiVisit = asset("website/service.png");
+const aboutTeam = asset("website/about-us.png");
 const transsionVisitThumbsUp = asset("website/transsion-visit-thumbs-up.png");
 const aura2 = asset("products/hmd-aura-2.jpg");
 
@@ -99,6 +98,7 @@ function bodyText(blocks: (typeof news)[number]["body"]): string {
   return blocks
     .map((block) => {
       if (typeof block === "string") return block;
+      if ("heading" in block) return `## ${block.heading}`;
       if ("list" in block) return block.list.map((li) => `- ${li}`).join("\n");
       return `> ${block.quote}`;
     })
@@ -144,7 +144,7 @@ const businessCardImages = {
 };
 
 const servicePhotos = {
-  distribution: { image: img(partnershipCeremony, "Siccotel and ZTE nubia teams at the partnership ceremony"), caption: "Siccotel and ZTE nubia mark their distribution partnership." },
+  distribution: { image: img(zteShanghaiVisit, "Seven people giving a thumbs-up in the lobby of the ZTE Shanghai R&D Center"), caption: "At the ZTE Shanghai R&D Center." },
   manufacturing: { image: img(aura2, "HMD Aura 2 smartphone in teal"), caption: "HMD Aura 2, featured by Siccotel Telecom." },
   retail: {
     image: img(
@@ -178,11 +178,11 @@ export const defaultDocs: DocMap = {
       actionLabel: heroIntro.action.label,
       actionHref: heroIntro.action.href,
     },
-    partnerStripTitle: "Trusted by Global Device Brands",
+    partnerStripTitle: "Trusted by Global Brands",
     glance: {
       eyebrow: "Get To Know Us",
       title: "Pakistan’s Largest Smartphone Distributors",
-      lead: "Founded in Karachi in 2001, Siccotel is a smartphone distributor, manufacturer and retailer with after-sales support in major cities across Pakistan. It is the official partner of leading global brands including Infinix, Samsung, itel, Nokia, realme, Tecno and ZTE nubia.",
+      lead: "Siccotel is one of the largest smartphone distributors, manufacturers and retailers with after-sales support in major cities across Pakistan. It is the official partner of leading global brands including Infinix, Samsung, itel, Nokia, realme, Tecno and ZTE nubia.",
       body: growthText,
       assurances: ["Authorized distribution", "Official warranty", "Genuine stock"],
       photos: [
@@ -250,7 +250,7 @@ export const defaultDocs: DocMap = {
     intro: [...aboutIntro],
     lookingAhead: "",
     photos: [
-      { image: img(partnershipSigning, "Siccotel and ZTE nubia teams at the partnership signing"), caption: "Signing the ZTE nubia partnership, 2025." },
+      { image: img(aboutTeam, "Group photo of Siccotel staff holding Pakistan flags around a table with a green and white cake and balloons"), caption: "" },
     ],
     stats: homeStats.map((s) => ({ ...s })),
     mission: { eyebrow: "Our mission", title: "Technology, Summed Up in One Word", text: mission },
@@ -317,7 +317,7 @@ export const defaultDocs: DocMap = {
       ],
     },
     photos: [
-      { image: img(assemblyFloor, "Mobile phone assembly floor shown by Siccotel Telecom"), caption: "Assembly operations, from Siccotel Telecom’s official photography." },
+      { image: img(assemblyLine, "Workers in white caps and coats at the benches of a mobile phone assembly line, under a Pakistan flag"), caption: "Assembly operations at Siccotel Telecom." },
       { image: img(factoryExterior, "Siccotel Telecom factory exterior with Siccotel signage"), caption: "The Siccotel Telecom facility in Karachi." },
     ],
     chain: {
@@ -332,7 +332,7 @@ export const defaultDocs: DocMap = {
       ],
     },
     chairman: {
-      photo: img(chairman, "Portrait accompanying the Chairman’s message on the Siccotel Telecom website"),
+      photo: img(chairman, "Portrait accompanying the Chairman’s message"),
       quote: "Our new facility symbolises more than masonry and equipment; it represents our commitment to evolving the technology landscape, local economic activity and excellence.",
       body: "We envision Pakistan not merely as a consumer of technology but as a meaningful participant in global innovation — and Siccotel Telecom will do its part with pride, while boosting the local economy through employment and localisation under the Made in Pakistan initiative.",
       attribution: "From the Chairman’s message, Siccotel Telecom.",
@@ -355,12 +355,12 @@ export const defaultDocs: DocMap = {
     hero: {
       eyebrow: "Partners",
       title: "Partnerships with Global Device Brands",
-      intro: "Siccotel’s relationships differ from brand to brand. Each one is described here as published by Siccotel — whether distribution, exclusive distribution, authorized reselling or a manufacturing partnership.",
+      intro: "Siccotel’s relationships differ from brand to brand. Each one is described here as published by Siccotel — whether distribution, authorized reselling or a manufacturing partnership.",
     },
     brandsSection: {
       eyebrow: "Device brands",
       title: "Distribution Partnerships",
-      note: "Start years are taken from Siccotel’s published journey timeline. ZTE nubia’s exclusive distribution was announced on Siccotel’s News & Media page.",
+      note: "",
     },
     brands: brandPartners.map((p) => ({ name: p.name, logo: img(p.logo!, p.name), relationship: p.relationship, details: [...p.details], logoScale: p.logoScale ?? 1 })),
     apple: { ...appleRelationship },
@@ -377,7 +377,7 @@ export const defaultDocs: DocMap = {
 
   newsPage: {
     hero: { eyebrow: "News & media", title: "Unlocking IT and Telecom Opportunities", intro: "Partnerships, industry events and milestones from Siccotel — most recent first." },
-    footnote: "Articles are republished from Siccotel’s News & Media page, which does not list publication dates. Event dates are shown only where an article states them.",
+    footnote: "Event dates are shown only where an article states them.",
   },
 
   contact: {

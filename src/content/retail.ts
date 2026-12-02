@@ -45,7 +45,7 @@ const engro = asset("logos/engro.png");
  */
 export const retail = {
   /** For phones, where the card below each route already carries the detail. */
-  introShort: "Buy from Sicco Store, find after-sales support through SiccoCare, or join the dealer network.",
+  introShort: "Buy from Sicco Store, find after-sales support through Alphacare, or join the dealer network.",
   intro:
     "Siccotel began as a retail business in Karachi and still reaches customers directly. Its products are sold through a nationwide network of wholesalers and retailers, through Sicco Store — its own online store — and through e-commerce clients across Pakistan.",
   physical: {
@@ -71,8 +71,6 @@ export const retail = {
 
 export type EcommerceClient = {
   name: string;
-  /** What the company is. The relationship itself is “e-commerce client”, as published. */
-  sector: string;
   url: string;
   logo: StaticImageData;
   serveAsIs?: boolean;
@@ -84,28 +82,28 @@ export const ecommerceClientGroups: ClientGroup[] = [
   {
     title: "Marketplaces & delivery platforms",
     clients: [
-      { name: "Daraz", sector: "Online marketplace", url: "https://www.daraz.pk/", logo: daraz },
-      { name: "PriceOye", sector: "Online electronics store", url: "https://priceoye.pk/", logo: priceoye },
-      { name: "foodpanda", sector: "Delivery platform", url: "https://www.foodpanda.pk/", logo: foodpanda },
-      { name: "Bykea", sector: "Delivery & mobility app", url: "https://www.bykea.com/", logo: bykea },
+      { name: "Daraz", url: "https://www.daraz.pk/", logo: daraz },
+      { name: "PriceOye", url: "https://priceoye.pk/", logo: priceoye },
+      { name: "foodpanda", url: "https://www.foodpanda.pk/", logo: foodpanda },
+      { name: "Bykea", url: "https://www.bykea.com/", logo: bykea },
     ],
   },
   {
     title: "Banks",
     clients: [
-      { name: "Alfamall", sector: "Online mall by Bank Alfalah", url: "https://alfamall.com/", logo: alfamall },
-      { name: "Standard Chartered", sector: "Bank", url: "https://www.sc.com/pk/", logo: standardChartered, serveAsIs: true },
-      { name: "Faysal Bank", sector: "Bank", url: "https://www.faysalbank.com/", logo: faysalBank },
-      { name: "Meezan Bank", sector: "Islamic bank", url: "https://www.meezanbank.com/", logo: meezanBank },
+      { name: "Alfamall", url: "https://alfamall.com/", logo: alfamall },
+      { name: "Standard Chartered", url: "https://www.sc.com/pk/", logo: standardChartered, serveAsIs: true },
+      { name: "Faysal Bank", url: "https://www.faysalbank.com/", logo: faysalBank },
+      { name: "Meezan Bank", url: "https://www.meezanbank.com/", logo: meezanBank },
     ],
   },
   {
     title: "Wallets, telecom & instalments",
     clients: [
-      { name: "JazzCash", sector: "Mobile wallet", url: "https://www.jazzcash.com.pk/", logo: jazzcash },
-      { name: "easypaisa", sector: "Mobile wallet", url: "https://easypaisa.com.pk/", logo: easypaisa },
-      { name: "Ufone", sector: "Mobile network", url: "https://www.ufone.com/", logo: ufone },
-      { name: "Kistpay", sector: "Smartphone instalment platform", url: "https://kistpay.pk/", logo: kistpay },
+      { name: "JazzCash", url: "https://www.jazzcash.com.pk/", logo: jazzcash },
+      { name: "easypaisa", url: "https://easypaisa.com.pk/", logo: easypaisa },
+      { name: "Ufone", url: "https://www.ufone.com/", logo: ufone },
+      { name: "Kistpay", url: "https://kistpay.pk/", logo: kistpay },
     ],
   },
 ];
@@ -117,7 +115,6 @@ export type ClientLogo = {
   name: string;
   logo: StaticImageData;
   url?: string;
-  sector?: string;
   /**
    * Serve the file without image optimisation. Used for small client-supplied
    * files (under ~80px tall), which the optimiser would otherwise size for a

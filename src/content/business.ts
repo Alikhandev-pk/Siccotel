@@ -39,7 +39,7 @@ export const businessActivities: BusinessActivity[] = [
       "A 120,000 sq. ft. operational space at Korangi Creek Industrial Park",
       "Assembly of mobile phones for different brands",
       "Supports the Government of Pakistan’s “Made in Pakistan” initiative",
-      "Strategic partners include HMD, Nokia, Zentality and Deploy",
+      "Strategic partners include HMD, Nokia, Zentality and ZTE nubia",
     ],
     next: { label: "Make a manufacturing enquiry", enquiry: "brand" },
     detailHref: "/assembly",
@@ -62,7 +62,7 @@ export const businessActivities: BusinessActivity[] = [
 ];
 
 export const afterSales = {
-  title: "SiccoCare After-Sales Support",
+  title: "Alphacare After-Sales Support",
   short: "After-sales service centres in major cities of Pakistan, and the right warranty check for your device.",
   text: "Customer service is a core value at Siccotel. The company supports customers after purchase, with after-sales service centres in major cities of Pakistan, and points them to the right warranty check for their device.",
 };

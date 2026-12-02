@@ -12,7 +12,7 @@ const zteNubia = asset("logos/zte-nubia.png");
 const hmdLight = asset("logos/hmd-light.png");
 const nokiaLight = asset("logos/nokia-light.png");
 const zentalityLight = asset("logos/zentality-light.png");
-const deployLight = asset("logos/deploy-light.png");
+const zteNubiaLight = asset("logos/zte-nubia-light.png");
 
 export type Partner = {
   name: string;
@@ -26,9 +26,8 @@ export type Partner = {
 };
 
 /**
- * Device brands. Relationship wording is deliberately specific: only ZTE nubia
- * is described as "exclusive", and only Apple as "Authorized Reseller",
- * because that is what the sources say.
+ * Device brands. Relationship wording is deliberately specific: only Apple is
+ * described as "Authorized Reseller", because that is what the sources say.
  */
 export const brandPartners: Partner[] = [
   {
@@ -40,8 +39,8 @@ export const brandPartners: Partner[] = [
   {
     name: "ZTE nubia",
     logo: zteNubia,
-    relationship: "Exclusive distributor & strategic partner",
-    details: ["Partnership announced 2025"],
+    relationship: "Distribution",
+    details: [],
     logoScale: 1.1,
   },
   {
@@ -87,7 +86,7 @@ export const brandPartners: Partner[] = [
 export const appleRelationship = {
   name: "Apple",
   relationship: "Authorized Reseller partner",
-  note: "Siccotel’s About page describes its Apple relationship as an Authorized Reseller partnership — a different arrangement from the distribution relationships above.",
+  note: "",
 };
 
 export const accessoryPartners = [
@@ -105,5 +104,5 @@ export const manufacturingPartners: Partner[] = [
   { name: "HMD (Human Mobile Devices)", logo: hmdLight, relationship: "Strategic partner of Siccotel Telecom", details: [] },
   { name: "Nokia", logo: nokiaLight, relationship: "Strategic partner of Siccotel Telecom", details: [], logoScale: 0.9 },
   { name: "Zentality", logo: zentalityLight, relationship: "Strategic partner of Siccotel Telecom", details: [] },
-  { name: "Deploy", logo: deployLight, relationship: "Strategic partner of Siccotel Telecom", details: [], logoScale: 1.1 },
+  { name: "ZTE nubia", logo: zteNubiaLight, relationship: "Strategic partner of Siccotel Telecom", details: [] },
 ];

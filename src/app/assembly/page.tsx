@@ -90,7 +90,7 @@ export default async function AssemblyPage() {
             <Reveal className="lg:col-span-5">
               <figure>
                 <div className="relative aspect-[4/3] overflow-hidden rounded-[4px] border border-line sm:aspect-[4/5]">
-                  <Image {...fillProps(doc.chairman.photo)} alt={doc.chairman.photo.alt} sizes="(min-width: 1024px) 470px, 100vw" className="object-cover object-[30%_50%]" />
+                  <Image {...fillProps(doc.chairman.photo)} alt={doc.chairman.photo.alt} quality={100} sizes="(min-width: 1024px) 600px, 125vw" className="object-cover object-[50%_15%]" />
                 </div>
               </figure>
             </Reveal>

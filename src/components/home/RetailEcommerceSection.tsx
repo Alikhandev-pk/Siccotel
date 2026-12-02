@@ -9,7 +9,7 @@ import { ClientsReveal } from "./ClientsReveal";
 import { GridReveal } from "../animations/GridReveal";
 import { Reveal } from "../animations/Reveal";
 
-const siccoCare = utilityNav[0];
+const alphacare = utilityNav[0];
 
 const supportLinksFor = (links: SettingsDoc["links"]) => [
   { label: "Android warranty check (Carlcare)", href: links.carlcareWarranty },
@@ -91,14 +91,14 @@ export function RetailEcommerceSection({ copy, clients, afterSales, links }: { c
             <PathCard
               id="path-care"
               icon={LifeBuoy}
-              title={siccoCare.label}
+              title={alphacare.label}
               text={
                 <>
                   <span className="md:hidden">{afterSales.short}</span>
                   <span className="hidden md:inline">{afterSales.text}</span>
                 </>
               }
-              action={<SecondaryAction href={siccoCare.href}>Go to SiccoCare</SecondaryAction>}
+              action={<SecondaryAction href={alphacare.href}>Go to Alphacare</SecondaryAction>}
             >
               <ul className="mt-2 md:mt-4 md:space-y-1">
                 {supportLinks.map((link) => (

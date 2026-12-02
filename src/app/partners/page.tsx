@@ -29,14 +29,16 @@ export default async function PartnersPage() {
                 <div className="flex flex-1 flex-col p-3 sm:p-6">
                   <h3 className="text-lg font-semibold">{p.name}</h3>
                   <p className={`mt-1 text-sm font-semibold ${p.relationship === "Distribution" ? "text-muted" : "text-accent"}`}>{p.relationship}</p>
-                  <ul className="mt-2 space-y-1 text-[0.875rem] text-ink-soft sm:mt-4 sm:space-y-1.5 sm:text-[0.9375rem]">
-                    {p.details.map((d) => (
-                      <li key={d} className="flex gap-2">
-                        <span aria-hidden className="mt-2.5 h-px w-3 shrink-0 bg-line-strong" />
-                        {d}
-                      </li>
-                    ))}
-                  </ul>
+                  {p.details.length > 0 && (
+                    <ul className="mt-2 space-y-1 text-[0.875rem] text-ink-soft sm:mt-4 sm:space-y-1.5 sm:text-[0.9375rem]">
+                      {p.details.map((d) => (
+                        <li key={d} className="flex gap-2">
+                          <span aria-hidden className="mt-2.5 h-px w-3 shrink-0 bg-line-strong" />
+                          {d}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </Reveal>
             ))}
@@ -50,7 +52,7 @@ export default async function PartnersPage() {
           <div>
             <h2 id="other-title" className="text-2xl font-semibold">{doc.apple.name}</h2>
             <p className="mt-1 text-sm font-semibold text-accent">{doc.apple.relationship}</p>
-            <p className="mt-4 leading-relaxed text-ink-soft">{doc.apple.note}</p>
+            {doc.apple.note && <p className="mt-4 leading-relaxed text-ink-soft">{doc.apple.note}</p>}
           </div>
           <div>
             <h2 className="text-2xl font-semibold">Accessories</h2>

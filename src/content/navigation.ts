@@ -18,7 +18,7 @@ export const mainNav = headerNav;
 
 /** Customer destinations, kept apart from the corporate navigation. */
 export const utilityNav = [
-  { label: "SiccoCare", detail: "Warranty and after-sales support", href: "/services#after-sales", external: false },
+  { label: "Alphacare", detail: "Warranty and after-sales support", href: "/services#after-sales", external: false },
   { label: "Sicco Store", detail: "Shop genuine devices online", href: externalLinks.siccoStore, external: true },
 ] as const;
 

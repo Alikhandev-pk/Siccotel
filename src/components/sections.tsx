@@ -112,7 +112,7 @@ export function PartnerLogo({ partner, height = 36, className = "", eager = fals
 }
 
 /** A static logo row. */
-export function PartnerStrip({ partners, title = "Trusted by Global Device Brands" }: { partners: LogoPartner[]; title?: string }) {
+export function PartnerStrip({ partners, title = "Trusted by Global Brands" }: { partners: LogoPartner[]; title?: string }) {
   return (
     <section aria-labelledby="partners-title" className="bg-white">
       <div className="container-site py-3 sm:py-6 lg:py-7">

@@ -15,7 +15,7 @@ import { pageMetadata } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Services",
   description:
-    "Siccotel’s services: nationwide smartphone distribution for global brands, local device assembly through Siccotel Telecom, retail and e-commerce, and SiccoCare after-sales support.",
+    "Siccotel’s services: nationwide smartphone distribution for global brands, local device assembly through Siccotel Telecom, retail and e-commerce, and Alphacare after-sales support.",
   path: "/services",
 });
 
@@ -52,36 +52,6 @@ function ActivitySection({ activity, index, links }: { activity: ServiceActivity
               </li>
             ))}
           </ul>
-          {activity.id === "retail" && (
-            <div className="mt-6 border-t border-line/60 pt-5 sm:mt-8 sm:pt-6">
-              <p className="text-xs font-semibold uppercase tracking-wider text-muted mb-3">
-                E-commerce &amp; corporate clients, as listed by Siccotel
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {homepageClients.map((partner) => (
-                  partner.url ? (
-                    <a
-                      key={partner.name}
-                      href={partner.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line bg-white px-3 text-sm font-medium text-ink transition-colors hover:border-accent hover:text-accent sm:min-h-0 sm:py-1 sm:text-xs"
-                    >
-                      <span>{partner.name}</span>
-                      {partner.sector && <span className="hidden text-[0.6875rem] text-muted sm:inline">{partner.sector}</span>}
-                    </a>
-                  ) : (
-                    <span
-                      key={partner.name}
-                      className="inline-flex min-h-11 items-center rounded-full border border-line bg-white px-3 text-sm font-medium text-ink sm:min-h-0 sm:py-1 sm:text-xs"
-                    >
-                      {partner.name}
-                    </span>
-                  )
-                ))}
-              </div>
-            </div>
-          )}
           <div className="mt-6 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:flex-wrap">
             {activity.cta && <ButtonLink href={enquiryHref(enquiryFor[activity.id] ?? "general")}>{activity.cta}</ButtonLink>}
             {activity.id === "manufacturing" && (
@@ -138,9 +108,9 @@ function ActivitySection({ activity, index, links }: { activity: ServiceActivity
               </div>
             ) : (
               <div
-                className={`relative overflow-hidden rounded-[4px] border border-line ${
-                  visual.contain ? "bg-white p-4 sm:p-10" : "aspect-[4/3]"
-                }`}
+                className={`relative overflow-hidden rounded-[4px] border border-line ${visual.contain ? "bg-white p-4 sm:p-10" : ""}`}
+                // Wide group photos keep their own shape, so nobody at the edges is cropped; taller ones are cut to 4:3.
+                style={visual.contain ? undefined : { aspectRatio: visual.image?.src ? Math.max(4 / 3, visual.image.width / visual.image.height) : 4 / 3 }}
               >
                 {!visual.image?.src ? null : visual.contain ? (
                   // Sized before it loads (same box as the loaded image), so lazy loading

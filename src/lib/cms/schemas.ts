@@ -141,7 +141,7 @@ export const docSchemas: Record<DocKey, { title: string; description: string; pa
   },
   services: {
     title: "Services",
-    description: "The three businesses (also used on the homepage cards) and SiccoCare after-sales support.",
+    description: "The three businesses (also used on the homepage cards) and Alphacare after-sales support.",
     path: "/services",
     fields: [
       hero,
@@ -154,7 +154,7 @@ export const docSchemas: Record<DocKey, { title: string; description: string; pa
         titleKey: "title",
         fields: [t("kicker", "Kicker"), t("title", "Title"), ta("summary", "Summary"), t("audience", "Who it’s for"), { type: "strings", key: "points", label: "Points", item: "Point" }, group("photo", "Photo", [image("image", "Photo"), t("caption", "Caption")]), t("cta", "Enquiry button label")],
       },
-      group("afterSales", "SiccoCare after-sales (#after-sales)", [t("eyebrow", "Eyebrow"), t("title", "Heading"), ta("short", "Short text (homepage phones)"), ta("text", "Text")]),
+      group("afterSales", "Alphacare after-sales (#after-sales)", [t("eyebrow", "Eyebrow"), t("title", "Heading"), ta("short", "Short text (homepage phones)"), ta("text", "Text")]),
     ],
   },
   assembly: {
@@ -278,7 +278,7 @@ export const collectionSchemas: Record<CollectionName, { title: string; singular
       t("context", "Event or period label (optional)", "e.g. Q4 2025. Shown above the title."),
       { type: "image", key: "cover", label: "Cover image (with alt text)", optional: true },
       { type: "focal", key: "coverPosition", label: "Cover crop position", imageKey: "cover", help: "Click the photo or use the sliders to choose what stays in view when the cover is cropped on cards." },
-      { type: "textarea", key: "body", label: "Article body", help: "Blank lines separate paragraphs. Start lines with “- ” for a list, or a paragraph with “> ” for a quotation." },
+      { type: "textarea", key: "body", label: "Article body", help: "Blank lines separate paragraphs. Start lines with “- ” for a list, or a paragraph with “## ” for a heading or “> ” for a quotation." },
       { type: "tags", key: "tags", label: "Keywords / tags", help: "Used for admin search and filtering. Press Enter or comma to add." },
       { type: "images", key: "gallery", label: "Gallery" },
     ],
