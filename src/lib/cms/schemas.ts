@@ -152,7 +152,7 @@ export const docSchemas: Record<DocKey, { title: string; description: string; pa
         item: "Business",
         fixed: true,
         titleKey: "title",
-        fields: [t("kicker", "Kicker"), t("title", "Title"), ta("summary", "Summary"), t("audience", "Who it’s for"), { type: "strings", key: "points", label: "Points", item: "Point" }, group("photo", "Photo", [image("image", "Photo"), t("caption", "Caption")]), t("cta", "Enquiry button label")],
+        fields: [t("kicker", "Kicker"), t("title", "Title"), ta("summary", "Summary"), t("audience", "Who it’s for"), { type: "strings", key: "points", label: "Points", item: "Point" }, group("photo", "Photo", [image("image", "Photo"), t("caption", "Caption")]), { type: "list", key: "morePhotos", label: "More photos (Services page, under the main photo)", item: "Photo", fields: [image("image", "Photo (with alt text)"), t("caption", "Visible caption")] }, t("cta", "Enquiry button label")],
       },
       group("afterSales", "Alphacare after-sales (#after-sales)", [t("eyebrow", "Eyebrow"), t("title", "Heading"), ta("short", "Short text (homepage phones)"), ta("text", "Text")]),
     ],

@@ -25,6 +25,7 @@ const enquiryFor: Record<string, EnquiryType> = { distribution: "brand", manufac
 
 function ActivitySection({ activity, index, links }: { activity: ServiceActivity; index: number; links: SettingsDoc["links"] }) {
   const visual = { ...activity.photo, contain: containIds.has(activity.id) };
+  const more = (activity.morePhotos ?? []).filter((p) => p.image?.src);
   const reversed = index % 2 === 1;
   return (
     <section
@@ -133,6 +134,14 @@ function ActivitySection({ activity, index, links }: { activity: ServiceActivity
             )}
             {visual.caption && <figcaption className="mt-2 text-sm text-muted">{visual.caption}</figcaption>}
           </figure>
+          {more.map((photo) => (
+            <figure key={photo.image.src} className="mt-4">
+              <div className="relative overflow-hidden rounded-[4px] border border-line" style={{ aspectRatio: Math.max(4 / 3, photo.image.width / photo.image.height) }}>
+                <Image {...fillProps(photo.image)} alt={photo.image.alt} quality={90} sizes="(min-width: 1536px) 640px, (min-width: 1024px) 42vw, 100vw" className="object-cover" />
+              </div>
+              {photo.caption && <figcaption className="mt-2 text-sm text-muted">{photo.caption}</figcaption>}
+            </figure>
+          ))}
         </Reveal>
       </div>
     </section>

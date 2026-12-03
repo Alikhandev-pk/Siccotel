@@ -1,36 +1,6 @@
 import type { StaticImageData } from "next/image";
 import { asset } from "@/content/asset-manifest";
 
-const transsionDelegation = asset("articles/transsion-hq-delegation.jpg");
-const transsionWelcome = asset("articles/transsion-welcome-screen-delegation.jpg");
-const transsionWelcomeGroup = asset("articles/transsion-welcome-screen-group.jpg");
-const pta5g = asset("articles/pta-5g-device-meeting.jpg");
-const milestoneSigning = asset("articles/zte-nubia-milestone-signing.jpg");
-const milestoneTeam = asset("articles/zte-nubia-milestone-team.jpg");
-const milestoneAward = asset("articles/zte-nubia-milestone-award.jpg");
-const milestoneCelebration = asset("articles/zte-nubia-milestone-celebration.jpg");
-const zteHq = asset("articles/zte-corporation-hq-visit.jpg");
-const zteHqMeeting = asset("articles/zte-nubia-hq-meeting.jpg");
-const partnershipHandshake = asset("articles/zte-nubia-partnership-handshake.jpg");
-const partnershipCeremony = asset("articles/zte-nubia-partnership-ceremony.jpg");
-const partnershipSigning = asset("articles/zte-nubia-partnership-signing.jpg");
-const partnershipLaunch = asset("articles/zte-nubia-partnership-launch.jpg");
-const launchEvent = asset("articles/zte-nubia-launch-event.jpg");
-const mwcHmd = asset("articles/mwc-barcelona-2025-hmd-booth.jpg");
-const mwc02 = asset("articles/mwc-barcelona-2025-meeting-02.jpg");
-const mwc03 = asset("articles/mwc-barcelona-2025-meeting-03.jpg");
-const mwcTecno = asset("articles/mwc-barcelona-2025-tecno-booth.jpg");
-const hmdMeeting = asset("articles/hmd-global-meeting-china.jpg");
-const tourFrankfurt = asset("articles/dealers-tour-frankfurt-group.jpg");
-const tourRiver = asset("articles/dealers-tour-frankfurt-river.jpg");
-const tourGroup = asset("articles/dealers-tour-europe-group.jpg");
-const tourArcade = asset("articles/dealers-tour-europe-arcade.jpg");
-const itcnPavilion = asset("articles/itcn-asia-2023-mobile-pavilion.jpg");
-const zteShanghai = asset("website/service.png");
-/** Stands in for the photos the client has yet to supply. */
-const placeholder = asset("articles/article-placeholder.png");
-const placeholderImage = { src: placeholder, alt: "Siccotel logo: photos for this article are coming soon" };
-
 export type NewsImage = { src: StaticImageData; alt: string; objectPosition?: string };
 
 export type NewsArticle = {
@@ -47,36 +17,11 @@ export type NewsArticle = {
 };
 
 /**
- * In display order: the client’s 17 Word documents (2 December 2026), restored
- * on 3 December 2026. Six articles show a placeholder until their photos arrive.
+ * In display order, newest first (article 17 → 1). Texts are the client’s Word
+ * documents (2 December 2026); photos are from the client’s Articles.zip
+ * (3 December 2026), one folder per article, the cover first.
  */
 export const news: NewsArticle[] = [
-  {
-    slug: "siccotel-chairman-visits-zte-shanghai-rd-center",
-    title: "Siccotel Chairman Mr. Usman Sultan Strengthens Global Tech Ties During Official Visit to ZTE Shanghai R&D Center",
-    context: "ZTE Shanghai R&D Center",
-    summary:
-      "Siccotel’s Chairman visited the ZTE Shanghai R&D Center in China for discussions on product roadmaps and long-term collaboration.",
-    body: [
-      "In a significant move toward deepening international technology partnerships, Mr. Usman Sultan, Chairman of Siccotel, paid an official visit to the ZTE Shanghai Research & Development Center in China. Welcomed by ZTE’s senior leadership and technical teams—accompanied by a prominent digital display reading “Warmly Welcome Mr. Usman from Pakistan Siccotel visiting ZTE”—the visit underscores Siccotel’s commitment to bringing cutting-edge global mobile innovation directly to Pakistan.",
-      { heading: "A Milestone in Cross-Border Collaboration" },
-      "The visit to ZTE’s flagship R&D facility represents more than a formal courtesy call; it reflects a shared strategic vision between one of the world’s leading telecommunications and device innovators and one of Pakistan’s most reliable distribution and retail partners. Pictured alongside key ZTE executives and R&D specialists in the center’s main lobby, Mr. Usman Sultan engaged in high-level discussions focused on future product roadmaps, technological advancements, and long-term market synergy.",
-      { heading: "Key Takeaways from the Visit" },
-      {
-        list: [
-          "Direct Executive Alignment: Strengthening leadership-level ties between Siccotel and ZTE to streamline decision-making and accelerate joint initiatives in Pakistan.",
-          "Firsthand Exposure to Next-Gen R&D: Gaining direct insight into ZTE’s latest innovations in smartphones, smart ecosystems, and next-generation connectivity at its Shanghai R&D hub.",
-          "Tailoring Global Tech for Local Consumers: Exploring product strategies designed specifically around the needs, preferences, and price points of Pakistani consumers.",
-          "Expanding Channel & Retail Momentum: Laying the groundwork for stronger supply chain coordination, timely device launches, and enhanced nationwide availability across Siccotel’s retail and e-commerce network.",
-        ],
-      },
-      { heading: "Driving Pakistan’s Mobile Ecosystem Forward" },
-      "As consumer demand for smarter, faster, and more reliable mobile technology continues to rise across Pakistan, direct collaboration with global R&D powerhouses becomes essential. Under Mr. Usman Sultan’s leadership, Siccotel continues to bridge the gap between international technology giants and local retail channels—ensuring that Pakistani consumers gain timely access to world-class devices backed by dependable distribution and after-sales support.",
-      { heading: "Looking Ahead" },
-      "The warm reception at the ZTE Shanghai R&D Center signals an exciting new chapter in the Siccotel–ZTE partnership. With stronger strategic alignment and a shared focus on innovation, both organizations are well-positioned to introduce impactful mobile solutions and drive sustained growth across Pakistan’s telecom and smartphone market.",
-    ],
-    images: [{ src: zteShanghai, alt: "Siccotel’s Chairman with ZTE executives and R&D specialists in the lobby of the ZTE Shanghai R&D Center" }],
-  },
   {
     slug: "siccotel-chairman-meets-hmd-leadership-in-dubai",
     title: "Siccotel Chairman Mr. Usman Sultan Meets HMD Leadership at AMEA Headquarters in Dubai to Chart Next Phase of Growth in Pakistan",
@@ -100,7 +45,10 @@ export const news: NewsArticle[] = [
       { heading: "Looking Ahead" },
       "The Dubai leadership meeting marks an exciting step forward in the Siccotel–HMD partnership. With shared ambition, strategic clarity, and a strong foundation already in place, both organizations are poised to enter their next chapter of growth and innovation in Pakistan.",
     ],
-    images: [placeholderImage],
+    images: [
+      { src: asset("articles/siccotel-chairman-meets-hmd-leadership-in-dubai/01.jpg"), alt: "Siccotel’s Chairman with HMD leadership in Dubai" },
+      { src: asset("articles/siccotel-chairman-meets-hmd-leadership-in-dubai/02.jpg"), alt: "Siccotel’s Chairman with HMD leadership in Dubai (photo 2 of 2)" },
+    ],
   },
   {
     slug: "nubia-neo-series-launch-in-pakistan",
@@ -125,7 +73,47 @@ export const news: NewsArticle[] = [
       { heading: "Looking Ahead" },
       "Siccotel’s presence at the nubia Neo Series launch reinforces its ongoing commitment to partnering with innovative global smartphone brands. As the Neo Series rolls out across retail and e-commerce channels in Pakistan, Siccotel remains dedicated to driving strong market reach and delivering cutting-edge mobile experiences to customers across the country.",
     ],
-    images: [placeholderImage],
+    images: [
+      { src: asset("articles/nubia-neo-series-launch-in-pakistan/01.jpg"), alt: "Siccotel and partners at the nubia Neo Series launch in Pakistan" },
+      { src: asset("articles/nubia-neo-series-launch-in-pakistan/02.jpg"), alt: "Siccotel and partners at the nubia Neo Series launch in Pakistan (photo 2 of 8)" },
+      { src: asset("articles/nubia-neo-series-launch-in-pakistan/03.jpg"), alt: "Siccotel and partners at the nubia Neo Series launch in Pakistan (photo 3 of 8)" },
+      { src: asset("articles/nubia-neo-series-launch-in-pakistan/04.jpg"), alt: "Siccotel and partners at the nubia Neo Series launch in Pakistan (photo 4 of 8)" },
+      { src: asset("articles/nubia-neo-series-launch-in-pakistan/05.jpg"), alt: "Siccotel and partners at the nubia Neo Series launch in Pakistan (photo 5 of 8)" },
+      { src: asset("articles/nubia-neo-series-launch-in-pakistan/06.jpg"), alt: "Siccotel and partners at the nubia Neo Series launch in Pakistan (photo 6 of 8)" },
+      { src: asset("articles/nubia-neo-series-launch-in-pakistan/07.jpg"), alt: "Siccotel and partners at the nubia Neo Series launch in Pakistan (photo 7 of 8)" },
+      { src: asset("articles/nubia-neo-series-launch-in-pakistan/08.jpg"), alt: "Siccotel and partners at the nubia Neo Series launch in Pakistan (photo 8 of 8)" },
+    ],
+  },
+  {
+    slug: "siccotel-chairman-visits-zte-shanghai-rd-center",
+    title: "Siccotel Chairman Mr. Usman Sultan Strengthens Global Tech Ties During Official Visit to ZTE Shanghai R&D Center",
+    context: "ZTE Shanghai R&D Center",
+    summary:
+      "Siccotel’s Chairman visited the ZTE Shanghai R&D Center in China for discussions on product roadmaps and long-term collaboration.",
+    body: [
+      "In a significant move toward deepening international technology partnerships, Mr. Usman Sultan, Chairman of Siccotel, paid an official visit to the ZTE Shanghai Research & Development Center in China. Welcomed by ZTE’s senior leadership and technical teams—accompanied by a prominent digital display reading “Warmly Welcome Mr. Usman from Pakistan Siccotel visiting ZTE”—the visit underscores Siccotel’s commitment to bringing cutting-edge global mobile innovation directly to Pakistan.",
+      { heading: "A Milestone in Cross-Border Collaboration" },
+      "The visit to ZTE’s flagship R&D facility represents more than a formal courtesy call; it reflects a shared strategic vision between one of the world’s leading telecommunications and device innovators and one of Pakistan’s most reliable distribution and retail partners. Pictured alongside key ZTE executives and R&D specialists in the center’s main lobby, Mr. Usman Sultan engaged in high-level discussions focused on future product roadmaps, technological advancements, and long-term market synergy.",
+      { heading: "Key Takeaways from the Visit" },
+      {
+        list: [
+          "Direct Executive Alignment: Strengthening leadership-level ties between Siccotel and ZTE to streamline decision-making and accelerate joint initiatives in Pakistan.",
+          "Firsthand Exposure to Next-Gen R&D: Gaining direct insight into ZTE’s latest innovations in smartphones, smart ecosystems, and next-generation connectivity at its Shanghai R&D hub.",
+          "Tailoring Global Tech for Local Consumers: Exploring product strategies designed specifically around the needs, preferences, and price points of Pakistani consumers.",
+          "Expanding Channel & Retail Momentum: Laying the groundwork for stronger supply chain coordination, timely device launches, and enhanced nationwide availability across Siccotel’s retail and e-commerce network.",
+        ],
+      },
+      { heading: "Driving Pakistan’s Mobile Ecosystem Forward" },
+      "As consumer demand for smarter, faster, and more reliable mobile technology continues to rise across Pakistan, direct collaboration with global R&D powerhouses becomes essential. Under Mr. Usman Sultan’s leadership, Siccotel continues to bridge the gap between international technology giants and local retail channels—ensuring that Pakistani consumers gain timely access to world-class devices backed by dependable distribution and after-sales support.",
+      { heading: "Looking Ahead" },
+      "The warm reception at the ZTE Shanghai R&D Center signals an exciting new chapter in the Siccotel–ZTE partnership. With stronger strategic alignment and a shared focus on innovation, both organizations are well-positioned to introduce impactful mobile solutions and drive sustained growth across Pakistan’s telecom and smartphone market.",
+    ],
+    images: [
+      { src: asset("articles/siccotel-chairman-visits-zte-shanghai-rd-center/01.jpg"), alt: "Siccotel’s Chairman with ZTE executives at the ZTE Shanghai R&D Center" },
+      { src: asset("articles/siccotel-chairman-visits-zte-shanghai-rd-center/02.jpg"), alt: "Siccotel’s Chairman with ZTE executives at the ZTE Shanghai R&D Center (photo 2 of 4)" },
+      { src: asset("articles/siccotel-chairman-visits-zte-shanghai-rd-center/03.jpg"), alt: "Siccotel’s Chairman with ZTE executives at the ZTE Shanghai R&D Center (photo 3 of 4)" },
+      { src: asset("articles/siccotel-chairman-visits-zte-shanghai-rd-center/04.jpg"), alt: "Siccotel’s Chairman with ZTE executives at the ZTE Shanghai R&D Center (photo 4 of 4)" },
+    ],
   },
   {
     slug: "siccotel-at-infinix-hot-70-series-launch",
@@ -148,7 +136,19 @@ export const news: NewsArticle[] = [
       { heading: "Looking Ahead" },
       "As the Infinix HOT 70 Series makes its way to customers across the country, Siccotel remains dedicated to strengthening brand partnerships, supporting retail channels, and delivering reliable smartphone access across Pakistan.",
     ],
-    images: [placeholderImage],
+    images: [
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/01.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch" },
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/02.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch (photo 2 of 11)" },
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/03.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch (photo 3 of 11)" },
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/04.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch (photo 4 of 11)" },
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/05.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch (photo 5 of 11)" },
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/06.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch (photo 6 of 11)" },
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/07.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch (photo 7 of 11)" },
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/08.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch (photo 8 of 11)" },
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/09.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch (photo 9 of 11)" },
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/10.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch (photo 10 of 11)" },
+      { src: asset("articles/siccotel-at-infinix-hot-70-series-launch/11.jpg"), alt: "Siccotel and partners at the Infinix HOT 70 Series launch (photo 11 of 11)" },
+    ],
   },
   {
     slug: "zong-zte-nubia-and-siccotel-5g-devices",
@@ -178,7 +178,10 @@ export const news: NewsArticle[] = [
       { heading: "Driving Next-Generation Connectivity Forward" },
       "The joint appearance of leadership from Zong, ZTE, nubia, and Siccotel reflects a shared commitment to preparing Pakistan’s mobile market for the 5G era. Together, the partners are setting the stage for greater device innovation, stronger industry cooperation, and improved access to next-generation mobile technology.",
     ],
-    images: [placeholderImage],
+    images: [
+      { src: asset("articles/zong-zte-nubia-and-siccotel-5g-devices/01.jpg"), alt: "Zong, ZTE nubia and Siccotel representatives at the signing" },
+      { src: asset("articles/zong-zte-nubia-and-siccotel-5g-devices/02.jpg"), alt: "Zong, ZTE nubia and Siccotel representatives at the signing (photo 2 of 2)" },
+    ],
   },
   {
     slug: "jazz-zte-and-siccotel-sign-mou",
@@ -208,7 +211,10 @@ export const news: NewsArticle[] = [
       { heading: "Looking Ahead" },
       "The MoU Signing Ceremony reflects a shared commitment among Jazz, ZTE, and Siccotel to build a stronger, more collaborative future. As the three organizations move forward under this framework, the partnership is positioned to deliver greater value, reliability, and innovation across the market.",
     ],
-    images: [placeholderImage],
+    images: [
+      { src: asset("articles/jazz-zte-and-siccotel-sign-mou/01.jpg"), alt: "Jazz, ZTE and Siccotel at the MoU signing ceremony" },
+      { src: asset("articles/jazz-zte-and-siccotel-sign-mou/02.jpg"), alt: "Jazz, ZTE and Siccotel at the MoU signing ceremony (photo 2 of 2)" },
+    ],
   },
   {
     slug: "siccotel-and-alif-finance-bnpl",
@@ -240,7 +246,14 @@ export const news: NewsArticle[] = [
       { heading: "A Smoother Way to Own a Phone" },
       "With the message “They’re already here — now expect easier access, smarter payments, and zero excuses” and “Better affordability, greater reach, and a smoother way to own the phone!”, the announcement underscores a shared focus on convenience and accessibility. Together, Siccotel and Alif Finance are positioning BNPL as a practical, customer-friendly way to expand smartphone ownership across Pakistan.",
     ],
-    images: [placeholderImage],
+    images: [
+      { src: asset("articles/siccotel-and-alif-finance-bnpl/01.jpg"), alt: "Siccotel and Alif Finance signing the BNPL partnership" },
+      { src: asset("articles/siccotel-and-alif-finance-bnpl/02.jpg"), alt: "Siccotel and Alif Finance signing the BNPL partnership (photo 2 of 6)" },
+      { src: asset("articles/siccotel-and-alif-finance-bnpl/03.jpg"), alt: "Siccotel and Alif Finance signing the BNPL partnership (photo 3 of 6)" },
+      { src: asset("articles/siccotel-and-alif-finance-bnpl/04.jpg"), alt: "Siccotel and Alif Finance signing the BNPL partnership (photo 4 of 6)" },
+      { src: asset("articles/siccotel-and-alif-finance-bnpl/05.jpg"), alt: "Siccotel and Alif Finance signing the BNPL partnership (photo 5 of 6)" },
+      { src: asset("articles/siccotel-and-alif-finance-bnpl/06.jpg"), alt: "Siccotel and Alif Finance signing the BNPL partnership (photo 6 of 6)" },
+    ],
   },
   {
     slug: "transsion-hosts-distributors-from-pakistan",
@@ -259,9 +272,18 @@ export const news: NewsArticle[] = [
       "Fresh beginnings, deeper collaborations, and greater possibilities ahead. Together, Transsion and its Pakistani distribution partners are working towards a stronger and more innovative future for the mobile technology industry.",
     ],
     images: [
-      { src: transsionDelegation, alt: "The Pakistan distributor delegation outside Transsion’s headquarters in China" },
-      { src: transsionWelcome, alt: "The delegation in front of a welcome screen inside Transsion’s offices" },
-      { src: transsionWelcomeGroup, alt: "Four members of the visit beneath Transsion’s welcome screen for the Pakistan delegation" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/01.jpg"), alt: "Pakistani distributors hosted by Transsion in China" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/02.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 2 of 12)" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/03.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 3 of 12)" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/04.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 4 of 12)" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/05.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 5 of 12)" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/06.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 6 of 12)" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/07.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 7 of 12)" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/08.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 8 of 12)" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/09.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 9 of 12)" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/10.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 10 of 12)" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/11.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 11 of 12)" },
+      { src: asset("articles/transsion-hosts-distributors-from-pakistan/12.jpg"), alt: "Pakistani distributors hosted by Transsion in China (photo 12 of 12)" },
     ],
   },
   {
@@ -282,7 +304,9 @@ export const news: NewsArticle[] = [
       "Siccotel remains committed to driving innovation, expanding device accessibility, and supporting Pakistan’s journey towards a more connected and digitally empowered future.",
       "Making 5G accessible. Making technology affordable. Connecting Pakistan to the future.",
     ],
-    images: [{ src: pta5g, alt: "Siccotel’s delegation during the meeting on 5G smart device adoption", objectPosition: "50% 0%" }],
+    images: [
+      { src: asset("articles/accelerating-5g-device-adoption-in-pakistan/01.jpg"), alt: "Siccotel’s delegation at the meeting on 5G device adoption in Pakistan" },
+    ],
   },
   {
     slug: "zte-nubia-and-siccotel-celebrate-a-major-milestone",
@@ -304,10 +328,20 @@ export const news: NewsArticle[] = [
       "Together, ZTE nubia and Siccotel are building momentum for an even stronger future in Pakistan.",
     ],
     images: [
-      { src: milestoneSigning, alt: "Siccotel and ZTE nubia representatives signing documents at the milestone event" },
-      { src: milestoneTeam, alt: "Siccotel and ZTE teams together at ZTE’s Pakistan office" },
-      { src: milestoneAward, alt: "A commemorative award being presented at the ZTE nubia milestone event" },
-      { src: milestoneCelebration, alt: "Siccotel and ZTE nubia teams cutting a cake together" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/01.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/02.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 2 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/03.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 3 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/04.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 4 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/05.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 5 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/06.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 6 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/07.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 7 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/08.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 8 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/09.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 9 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/10.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 10 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/11.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 11 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/12.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 12 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/13.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 13 of 14)" },
+      { src: asset("articles/zte-nubia-and-siccotel-celebrate-a-major-milestone/14.jpg"), alt: "ZTE nubia and Siccotel teams celebrating the milestone (photo 14 of 14)" },
     ],
   },
   {
@@ -327,8 +361,34 @@ export const news: NewsArticle[] = [
       "The future is locked. New technology is on the way.",
     ],
     images: [
-      { src: zteHq, alt: "Siccotel visitors outside ZTE Corporation headquarters beneath a welcome banner" },
-      { src: zteHqMeeting, alt: "A Siccotel representative and a ZTE executive exchanging gifts at the headquarters meeting" },
+      { src: asset("articles/siccotel-at-zte-nubia-headquarters/01.jpg"), alt: "The Siccotel delegation at ZTE Corporation headquarters" },
+      { src: asset("articles/siccotel-at-zte-nubia-headquarters/02.jpg"), alt: "The Siccotel delegation at ZTE Corporation headquarters (photo 2 of 8)" },
+      { src: asset("articles/siccotel-at-zte-nubia-headquarters/03.jpg"), alt: "The Siccotel delegation at ZTE Corporation headquarters (photo 3 of 8)" },
+      { src: asset("articles/siccotel-at-zte-nubia-headquarters/04.jpg"), alt: "The Siccotel delegation at ZTE Corporation headquarters (photo 4 of 8)" },
+      { src: asset("articles/siccotel-at-zte-nubia-headquarters/05.jpg"), alt: "The Siccotel delegation at ZTE Corporation headquarters (photo 5 of 8)" },
+      { src: asset("articles/siccotel-at-zte-nubia-headquarters/06.jpg"), alt: "The Siccotel delegation at ZTE Corporation headquarters (photo 6 of 8)" },
+      { src: asset("articles/siccotel-at-zte-nubia-headquarters/07.jpg"), alt: "The Siccotel delegation at ZTE Corporation headquarters (photo 7 of 8)" },
+      { src: asset("articles/siccotel-at-zte-nubia-headquarters/08.jpg"), alt: "The Siccotel delegation at ZTE Corporation headquarters (photo 8 of 8)" },
+    ],
+  },
+  {
+    slug: "siccotel-x-zte-nubia-launch-event",
+    title: "Siccotel × ZTE nubia Launch Event",
+    summary:
+      "Bringing Innovation, Performance, and Next-Generation Mobile Technology to Pakistan",
+    body: [
+      "Siccotel marked an exciting milestone in Pakistan’s mobile technology industry with the launch of ZTE nubia, bringing together innovation, advanced technology, and a shared vision of delivering exceptional mobile experiences to consumers.",
+      "The launch event celebrated the introduction of nubia’s innovative smartphone portfolio through an engaging experience featuring product showcases, live device demonstrations, and informative presentations. The occasion brought together technology enthusiasts, industry representatives, and business partners to experience the brand’s vision and explore the capabilities of its latest devices.",
+      "From the carefully designed event setup to the presentation of the devices, every element reflected nubia’s commitment to innovation, performance, and modern design. The atmosphere was filled with excitement and anticipation as attendees got the opportunity to explore the smartphones up close, experience their features, and learn more about the technology behind the brand.",
+      "The live demonstrations offered valuable insights into the devices’ design, functionality, and performance, allowing participants to experience the products beyond traditional presentations. These interactive sessions highlighted nubia’s focus on combining cutting-edge technology with practical features designed to meet the expectations of today’s smartphone users.",
+      "For Siccotel, this launch represents another important step in its commitment to introducing globally recognized technology brands and innovative mobile products to the Pakistani market. Through its distribution expertise, extensive retail network, and established industry relationships, Siccotel aims to make nubia devices more accessible to consumers across Pakistan.",
+      "The collaboration between Siccotel and ZTE nubia reflects a shared ambition to strengthen the mobile technology ecosystem, expand consumer choices, and bring innovative smartphone experiences to a rapidly evolving market.",
+      "As consumer expectations continue to grow, the introduction of nubia adds another exciting dimension to Pakistan’s smartphone landscape, offering new opportunities for technology adoption and market development.",
+      "The event was more than just a product launch; it was a celebration of innovation, collaboration, and the possibilities that lie ahead for the mobile industry.",
+      "A new name, a new experience, and a bold step forward in mobile innovation. Siccotel and ZTE nubia are bringing the future of smartphone technology closer to Pakistan.",
+    ],
+    images: [
+      { src: asset("articles/siccotel-x-zte-nubia-launch-event/01.jpg"), alt: "Siccotel and ZTE nubia representatives at the launch event" },
     ],
   },
   {
@@ -348,29 +408,10 @@ export const news: NewsArticle[] = [
       "Together, Siccotel and ZTE nubia are setting the foundation for a new chapter of smartphone innovation, accessibility, and growth in Pakistan.",
     ],
     images: [
-      { src: partnershipSigning, alt: "Siccotel and ZTE nubia teams at the partnership signing table" },
-      { src: partnershipHandshake, alt: "Representatives of ZTE nubia and Siccotel shaking hands" },
-      { src: partnershipCeremony, alt: "Siccotel and ZTE nubia teams at the partnership ceremony" },
-      { src: partnershipLaunch, alt: "Siccotel and ZTE nubia representatives marking the partnership" },
+      { src: asset("articles/siccotel-joins-hands-with-zte-nubia/01.jpg"), alt: "Siccotel and ZTE nubia teams at the partnership signing ceremony" },
+      { src: asset("articles/siccotel-joins-hands-with-zte-nubia/02.jpg"), alt: "Siccotel and ZTE nubia teams at the partnership signing ceremony (photo 2 of 3)" },
+      { src: asset("articles/siccotel-joins-hands-with-zte-nubia/03.jpg"), alt: "Siccotel and ZTE nubia teams at the partnership signing ceremony (photo 3 of 3)" },
     ],
-  },
-  {
-    slug: "siccotel-x-zte-nubia-launch-event",
-    title: "Siccotel × ZTE nubia Launch Event",
-    summary:
-      "Bringing Innovation, Performance, and Next-Generation Mobile Technology to Pakistan",
-    body: [
-      "Siccotel marked an exciting milestone in Pakistan’s mobile technology industry with the launch of ZTE nubia, bringing together innovation, advanced technology, and a shared vision of delivering exceptional mobile experiences to consumers.",
-      "The launch event celebrated the introduction of nubia’s innovative smartphone portfolio through an engaging experience featuring product showcases, live device demonstrations, and informative presentations. The occasion brought together technology enthusiasts, industry representatives, and business partners to experience the brand’s vision and explore the capabilities of its latest devices.",
-      "From the carefully designed event setup to the presentation of the devices, every element reflected nubia’s commitment to innovation, performance, and modern design. The atmosphere was filled with excitement and anticipation as attendees got the opportunity to explore the smartphones up close, experience their features, and learn more about the technology behind the brand.",
-      "The live demonstrations offered valuable insights into the devices’ design, functionality, and performance, allowing participants to experience the products beyond traditional presentations. These interactive sessions highlighted nubia’s focus on combining cutting-edge technology with practical features designed to meet the expectations of today’s smartphone users.",
-      "For Siccotel, this launch represents another important step in its commitment to introducing globally recognized technology brands and innovative mobile products to the Pakistani market. Through its distribution expertise, extensive retail network, and established industry relationships, Siccotel aims to make nubia devices more accessible to consumers across Pakistan.",
-      "The collaboration between Siccotel and ZTE nubia reflects a shared ambition to strengthen the mobile technology ecosystem, expand consumer choices, and bring innovative smartphone experiences to a rapidly evolving market.",
-      "As consumer expectations continue to grow, the introduction of nubia adds another exciting dimension to Pakistan’s smartphone landscape, offering new opportunities for technology adoption and market development.",
-      "The event was more than just a product launch; it was a celebration of innovation, collaboration, and the possibilities that lie ahead for the mobile industry.",
-      "A new name, a new experience, and a bold step forward in mobile innovation. Siccotel and ZTE nubia are bringing the future of smartphone technology closer to Pakistan.",
-    ],
-    images: [{ src: launchEvent, alt: "Siccotel and ZTE nubia representatives with guests at the launch event" }],
   },
   {
     slug: "strategic-collaborations-at-mwc-barcelona-2025",
@@ -390,10 +431,12 @@ export const news: NewsArticle[] = [
       "MWC Barcelona 2025 marked another important step in strengthening global partnerships, fostering collaborative innovation, and shaping new possibilities for the future of mobile technology.",
     ],
     images: [
-      { src: mwcHmd, alt: "Siccotel representatives with industry executives at the HMD stand, MWC Barcelona 2025" },
-      { src: mwcTecno, alt: "Siccotel representatives at the Tecno stand, MWC Barcelona 2025" },
-      { src: mwc02, alt: "Siccotel representatives meeting a brand official at MWC Barcelona 2025" },
-      { src: mwc03, alt: "Two Siccotel representatives at MWC Barcelona 2025" },
+      { src: asset("articles/strategic-collaborations-at-mwc-barcelona-2025/01.jpg"), alt: "Siccotel representatives at MWC Barcelona 2025" },
+      { src: asset("articles/strategic-collaborations-at-mwc-barcelona-2025/02.jpg"), alt: "Siccotel representatives at MWC Barcelona 2025 (photo 2 of 6)" },
+      { src: asset("articles/strategic-collaborations-at-mwc-barcelona-2025/03.jpg"), alt: "Siccotel representatives at MWC Barcelona 2025 (photo 3 of 6)" },
+      { src: asset("articles/strategic-collaborations-at-mwc-barcelona-2025/04.jpg"), alt: "Siccotel representatives at MWC Barcelona 2025 (photo 4 of 6)" },
+      { src: asset("articles/strategic-collaborations-at-mwc-barcelona-2025/05.jpg"), alt: "Siccotel representatives at MWC Barcelona 2025 (photo 5 of 6)" },
+      { src: asset("articles/strategic-collaborations-at-mwc-barcelona-2025/06.jpg"), alt: "Siccotel representatives at MWC Barcelona 2025 (photo 6 of 6)" },
     ],
   },
   {
@@ -412,7 +455,9 @@ export const news: NewsArticle[] = [
       "The meeting represents a positive step towards strengthening the relationship between Siccotel and HMD Global, with a shared vision of making reliable, innovative, and affordable mobile technology more accessible to consumers across Pakistan.",
       "Together, Siccotel and HMD Global are exploring new possibilities to shape the future of Pakistan’s mobile industry through innovation, collaboration, and strategic growth.",
     ],
-    images: [{ src: hmdMeeting, alt: "Siccotel and HMD Global representatives at HMD’s offices" }],
+    images: [
+      { src: asset("articles/strategic-partnership-for-innovation-and-growth-hmd/01.jpg"), alt: "Siccotel and HMD representatives at HMD" },
+    ],
   },
   {
     slug: "dealers-europe-tour",
@@ -429,10 +474,13 @@ export const news: NewsArticle[] = [
       "Building relationships, celebrating partnerships, and creating memories beyond business – the Dealers Europe Tour was truly an experience to remember.",
     ],
     images: [
-      { src: tourFrankfurt, alt: "Dealers and team members gathered on a rooftop overlooking Frankfurt" },
-      { src: tourRiver, alt: "Tour participants on a river boat in Frankfurt" },
-      { src: tourGroup, alt: "The dealer tour group in front of a historic building in Europe" },
-      { src: tourArcade, alt: "Tour participants in a decorated shopping arcade" },
+      { src: asset("articles/dealers-europe-tour/01.jpg"), alt: "Siccotel dealers on the Europe tour" },
+      { src: asset("articles/dealers-europe-tour/02.jpg"), alt: "Siccotel dealers on the Europe tour (photo 2 of 7)" },
+      { src: asset("articles/dealers-europe-tour/03.jpg"), alt: "Siccotel dealers on the Europe tour (photo 3 of 7)" },
+      { src: asset("articles/dealers-europe-tour/04.jpg"), alt: "Siccotel dealers on the Europe tour (photo 4 of 7)" },
+      { src: asset("articles/dealers-europe-tour/05.jpg"), alt: "Siccotel dealers on the Europe tour (photo 5 of 7)" },
+      { src: asset("articles/dealers-europe-tour/06.jpg"), alt: "Siccotel dealers on the Europe tour (photo 6 of 7)" },
+      { src: asset("articles/dealers-europe-tour/07.jpg"), alt: "Siccotel dealers on the Europe tour (photo 7 of 7)" },
     ],
   },
   {
@@ -454,7 +502,12 @@ export const news: NewsArticle[] = [
       "With 33 dedicated members, the association remains committed to promoting local mobile phone manufacturing, supporting economic growth, creating industry opportunities, and enhancing Pakistan’s technological capabilities.",
       "Through continued collaboration between the government and private sector, Pakistan’s mobile manufacturing industry can move towards a stronger, more competitive, and globally recognized future.",
     ],
-    images: [{ src: itcnPavilion, alt: "Industry representatives at the Mobile Phone Pavilion, ITCN Asia 2023" }],
+    images: [
+      { src: asset("articles/promoting-locally-manufactured-products/01.jpg"), alt: "Siccotel at the Mobile Phone Pavilion, ITCN Asia 2023" },
+      { src: asset("articles/promoting-locally-manufactured-products/02.jpg"), alt: "Siccotel at the Mobile Phone Pavilion, ITCN Asia 2023 (photo 2 of 4)" },
+      { src: asset("articles/promoting-locally-manufactured-products/03.jpg"), alt: "Siccotel at the Mobile Phone Pavilion, ITCN Asia 2023 (photo 3 of 4)" },
+      { src: asset("articles/promoting-locally-manufactured-products/04.jpg"), alt: "Siccotel at the Mobile Phone Pavilion, ITCN Asia 2023 (photo 4 of 4)" },
+    ],
   },
 ];
 

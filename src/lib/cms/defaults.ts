@@ -30,7 +30,9 @@ const outlinedMap = asset("website/pakistan-regional-map-outlined.png");
 const ecommerceClientsArt = asset("website/ecommerce-clients.png");
 const hmdMeeting = asset("articles/hmd-global-meeting-china.jpg");
 const zteShanghaiVisit = asset("website/service.png");
+const bestPartnerAward = asset("website/service-2.jpg");
 const aboutTeam = asset("website/about-us.png");
+const aboutTeam2 = asset("website/about-us-2.png");
 const transsionVisitThumbsUp = asset("website/transsion-visit-thumbs-up.png");
 const aura2 = asset("products/hmd-aura-2.jpg");
 
@@ -251,6 +253,7 @@ export const defaultDocs: DocMap = {
     lookingAhead: "",
     photos: [
       { image: img(aboutTeam, "Group photo of Siccotel staff holding Pakistan flags around a table with a green and white cake and balloons"), caption: "" },
+      { image: img(aboutTeam2, "Seven members of the Siccotel team standing in a row outside a white building in daylight"), caption: "" },
     ],
     stats: homeStats.map((s) => ({ ...s })),
     mission: { eyebrow: "Our mission", title: "Technology, Summed Up in One Word", text: mission },
@@ -290,6 +293,7 @@ export const defaultDocs: DocMap = {
       audience: a.audience,
       points: [...a.points],
       photo: servicePhotos[a.id as keyof typeof servicePhotos],
+      morePhotos: a.id === "distribution" ? [{ image: img(bestPartnerAward, "Siccotel team members on stage receiving a Best Partner award plaque"), caption: "" }] : [],
       cta: a.next.label,
     })),
     afterSales: { eyebrow: "For customers", title: afterSales.title, short: afterSales.short, text: afterSales.text },

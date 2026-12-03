@@ -19,6 +19,15 @@ export type HeroBanner = {
  */
 export const heroBanners: HeroBanner[] = [
   {
+    id: "reliable-partner",
+    src: "/assets/banners/reliable-partner-banner.png",
+    alt: "Siccotel banner: “Your Most Reliable Partner!”, “Trusted by leading brands. Recognized for performance. Committed to growing together.”, beside a collage of Siccotel’s leadership with partner brands at meetings, launches and award ceremonies.",
+    background: "#242627",
+    brand: "Siccotel",
+    title: "Your Most Reliable Partner!",
+    link: { label: "Our Partners", href: "/partners" },
+  },
+  {
     id: "samsung",
     src: "/assets/banners/samsung-galaxy-s26-series-campaign.png",
     alt: "Samsung campaign: Galaxy S26 Series, “Galaxy AI is here”, “Get Yours Now!”, with the S26 FE, S26, S26+ and S26 Ultra fanned out in mint, white, blue and violet.",

@@ -170,6 +170,8 @@ export type ServiceActivity = {
   audience: string;
   points: string[];
   photo: Figure;
+  /** Shown under the main photo on the Services page only. Older stored content may lack it. */
+  morePhotos?: Figure[];
   cta: string;
 };
 

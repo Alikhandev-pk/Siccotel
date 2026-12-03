@@ -328,9 +328,9 @@ export function HeroCarousel({ banners, intro }: { banners: HeroBanner[]; intro:
               {banner.ctaHref && (
               <a
                 href={banner.ctaHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`${banner.ctaLabel || "Open link"}: ${banner.brand} ${banner.title} (opens in a new tab)`}
+                // Only links to other sites open in a new tab; a page of this site opens in place.
+                {...(/^https?:/.test(banner.ctaHref) ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                aria-label={`${banner.ctaLabel || "Open link"}: ${banner.brand} ${banner.title}${/^https?:/.test(banner.ctaHref) ? " (opens in a new tab)" : ""}`}
                 className="group inline-flex min-h-11 shrink-0 items-center gap-1 text-[0.9375rem] font-semibold text-accent lg:mt-2 lg:gap-1.5 lg:text-sm"
               >
                 <span className="link-line pb-0.5 lg:hidden">{banner.ctaHref.includes("siccostore") ? "Sicco Store" : banner.ctaLabel || "Open"}</span>

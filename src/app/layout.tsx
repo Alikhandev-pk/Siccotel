@@ -4,6 +4,7 @@ import { Archivo, Inter } from "next/font/google";
 import "./globals.css";
 import { SiteHeaderServer } from "@/components/SiteHeaderServer";
 import { SiteFooter } from "@/components/SiteFooter";
+import { SiteWhatsAppFloat } from "@/components/WhatsAppFloat";
 import { ScrollManager } from "@/components/animations/ScrollManager";
 import { PageMotion } from "@/components/animations/PageMotion";
 import { SmoothScroll } from "@/components/animations/SmoothScroll";
@@ -42,6 +43,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <SiteFooter />
+        <Suspense fallback={null}>
+          <SiteWhatsAppFloat />
+        </Suspense>
         <SmoothScroll />
         <Suspense fallback={null}>
           <ScrollManager />

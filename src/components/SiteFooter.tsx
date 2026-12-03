@@ -52,15 +52,16 @@ export async function SiteFooter() {
         </div>
 
         {/* 2. Company */}
-        <nav aria-label="Footer" className="col-span-1 lg:col-span-4">
+        <nav aria-label="Footer" className="col-span-1 lg:col-span-3">
           <h2 className="text-xs font-bold tracking-[0.14em] text-white uppercase">Company</h2>
-          <div className="mt-3 grid grid-cols-2 gap-x-4 sm:gap-x-6">
+          {/* On wide screens the two lists sit at their natural width, so no label wraps. */}
+          <div className="mt-3 grid grid-cols-2 gap-x-4 sm:gap-x-6 lg:grid-cols-[auto_auto] lg:justify-start lg:gap-x-8">
             <ul className="space-y-1.5 sm:space-y-2">
               {companyCol1.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-white/80 transition-colors hover:text-white hover:underline underline-offset-4"
+                    className="text-sm whitespace-nowrap text-white/80 transition-colors hover:text-white hover:underline underline-offset-4"
                   >
                     {item.label}
                   </Link>
@@ -72,7 +73,7 @@ export async function SiteFooter() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-white/80 transition-colors hover:text-white hover:underline underline-offset-4"
+                    className="text-sm whitespace-nowrap text-white/80 transition-colors hover:text-white hover:underline underline-offset-4"
                   >
                     {item.label}
                   </Link>
@@ -89,7 +90,7 @@ export async function SiteFooter() {
             <li>
               <Link
                 href={utilityNav[0].href}
-                className="text-sm text-white/80 transition-colors hover:text-white hover:underline underline-offset-4"
+                className="text-sm whitespace-nowrap text-white/80 transition-colors hover:text-white hover:underline underline-offset-4"
               >
                 {utilityNav[0].label}
               </Link>
@@ -100,7 +101,7 @@ export async function SiteFooter() {
                   href={item.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm text-white/80 transition-colors hover:text-white hover:underline underline-offset-4"
+                  className="text-sm whitespace-nowrap text-white/80 transition-colors hover:text-white hover:underline underline-offset-4"
                 >
                   {item.label}
                   <span className="sr-only"> (opens in a new tab)</span>
@@ -111,7 +112,7 @@ export async function SiteFooter() {
         </div>
 
         {/* 4. Contact */}
-        <div className="col-span-1 sm:col-span-2 lg:col-span-3">
+        <div className="col-span-1 sm:col-span-2 lg:col-span-4">
           <h2 className="text-xs font-bold tracking-[0.14em] text-white uppercase">Contact</h2>
           <ul className="mt-3 space-y-2.5 text-sm sm:space-y-3">
             <li className="flex items-start gap-2.5">

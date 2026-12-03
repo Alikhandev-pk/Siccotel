@@ -564,7 +564,8 @@
 
 /* The admin area replaces the public header and footer with its own frame. */
 body:has([data-admin-shell]) .site-header,
-body:has([data-admin-shell]) .site-footer {
+body:has([data-admin-shell]) .site-footer,
+body:has([data-admin-shell]) .whatsapp-float {
   display: none;
 }
 
