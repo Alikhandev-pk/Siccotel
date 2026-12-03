@@ -237,7 +237,7 @@ export function NewsCard({
           </Link>
         </h3>
         <p className={`mt-3 leading-relaxed text-muted ${large ? "max-w-2xl text-lg" : ""} ${compact ? "hidden md:block" : ""}`}>{article.summary}</p>
-        <span aria-hidden className={`mt-auto items-center gap-2 pt-5 text-sm font-semibold text-ink group-hover:text-accent ${compact ? "hidden md:inline-flex" : "inline-flex"}`}>
+        <span aria-hidden className={`mt-auto items-center gap-2 pt-5 text-sm font-semibold text-ink ${compact ? "hidden md:inline-flex" : "inline-flex"}`}>
           Read article <ArrowSwap />
         </span>
       </div>

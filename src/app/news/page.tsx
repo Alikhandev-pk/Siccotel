@@ -34,7 +34,7 @@ export default async function NewsPage() {
               <div className="lg:col-span-5">
                 <p className="text-xs font-semibold tracking-[0.12em] text-accent uppercase">Latest</p>
                 <h2 className="mt-2 text-[1.75rem] leading-tight font-semibold sm:mt-3 sm:text-4xl">
-                  <Link href={`/news/${lead.slug}`} className="after:absolute after:inset-0 group-hover:text-accent">
+                  <Link href={`/news/${lead.slug}`} className="after:absolute after:inset-0">
                     {lead.title}
                   </Link>
                 </h2>
