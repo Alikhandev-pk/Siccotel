@@ -40,7 +40,7 @@ export const brandPartners: Partner[] = [
     name: "ZTE nubia",
     logo: zteNubia,
     relationship: "Distribution",
-    details: [],
+    details: ["Devices since 2025"],
     logoScale: 1.1,
   },
   {

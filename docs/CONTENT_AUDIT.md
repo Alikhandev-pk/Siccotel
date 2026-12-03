@@ -41,7 +41,7 @@ The history below explains why the numbers were held back until then. Siccotel's
 The client asked for these changes. Where they differ from the checklist above, these apply:
 
 - **SiccoCare** is now shown as **Alphacare** across the site. Its links are unchanged.
-- **ZTE nubia** is listed under “Distribution” on the Partners page, without “Exclusive distributor & strategic partner” or the 2025 announcement line. The journey timeline and the Partners introduction were aligned. ZTE nubia news articles keep the wording the client supplied.
+- **ZTE nubia** is listed under “Distribution” (“Devices since 2025”) on the Partners page, without “Exclusive distributor & strategic partner” or the 2025 announcement line. The journey timeline and the Partners introduction were aligned. ZTE nubia news articles keep the wording the client supplied.
 - **Siccotel Telecom partners:** ZTE nubia replaces Deploy (Assembly, Partners and Services pages).
 - **Text:** the homepage introduction (the Karachi 2001 line was removed), the About introduction, the footer description and the homepage logo strip heading.
 - **Photos:** About, Services (Distribution) and the Chairman’s message use client-supplied files: `about-us.png`, `service.png` and `ceo-round.png`. The Assembly page uses the homepage assembly-line photo.
