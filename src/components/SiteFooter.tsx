@@ -4,6 +4,7 @@ import { company } from "@/content/company";
 import { getSettings } from "@/lib/cms/public";
 import { mainNav, utilityNav } from "@/content/navigation";
 import { contactEmails, whatsappContact } from "@/lib/contact-links";
+import { AddressLines } from "./AddressLines";
 import { SocialIcon, WhatsAppIcon } from "./SocialIcon";
 import { SiccotelLogo } from "./SiccotelLogo";
 
@@ -116,11 +117,7 @@ export async function SiteFooter() {
             <li className="flex items-start gap-2.5">
               <MapPin aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-brand" strokeWidth={2} />
               <address className="not-italic leading-relaxed text-white/80">
-                {contact.headOffice.lines.map((l) => (
-                  <span key={l} className="block">
-                    {l}
-                  </span>
-                ))}
+                <AddressLines lines={contact.headOffice.lines} />
               </address>
             </li>
             {emails.map((e) => (

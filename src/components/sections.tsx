@@ -203,6 +203,7 @@ export function NewsCard({
           <div className="absolute inset-0 transition-transform duration-[250ms] ease-out group-hover:scale-[1.02] group-has-[a:focus-visible]:scale-[1.02]">
             <Image
               {...fillProps(image)} alt={image.alt}
+              quality={90}
               placeholder="empty"
               sizes={large ? "(min-width: 1024px) 720px, 100vw" : "(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"}
               className="object-cover"

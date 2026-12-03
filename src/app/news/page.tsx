@@ -28,7 +28,7 @@ export default async function NewsPage() {
             <article className="group relative grid items-center gap-4 border-b border-line pb-7 sm:gap-8 sm:pb-14 lg:grid-cols-12 lg:gap-12 lg:pb-20">
               <div className="relative aspect-[16/10] overflow-hidden rounded-[4px] border border-line bg-stone lg:col-span-7">
                 {lead.cover?.src && (
-                  <Image {...fillProps(lead.cover)} alt="" priority sizes="(min-width: 1024px) 680px, 100vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" style={{ objectPosition: lead.coverPosition || "50% 50%" }} />
+                  <Image {...fillProps(lead.cover)} alt="" priority quality={90} sizes="(min-width: 1024px) 680px, 100vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" style={{ objectPosition: lead.coverPosition || "50% 50%" }} />
                 )}
               </div>
               <div className="lg:col-span-5">

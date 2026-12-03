@@ -46,7 +46,7 @@ export default async function AboutPage() {
                 <figure>
                   {/* Wide group photos keep their own shape, so nobody at the edges is cropped; taller ones are cut to 3:2. */}
                   <div className="relative overflow-hidden rounded-[4px] border border-line" style={{ aspectRatio: Math.max(3 / 2, photo.image.width / photo.image.height) }}>
-                    <Image {...fillProps(photo.image)} alt={photo.image.alt} sizes="(min-width: 1024px) 470px, 100vw" className="object-cover" />
+                    <Image {...fillProps(photo.image)} alt={photo.image.alt} quality={90} sizes="(min-width: 1536px) 640px, (min-width: 1024px) 42vw, 100vw" className="object-cover" />
                   </div>
                   {photo.caption && <figcaption className="mt-2 text-sm text-muted">{photo.caption}</figcaption>}
                 </figure>

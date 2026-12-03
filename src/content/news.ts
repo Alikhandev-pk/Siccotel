@@ -25,9 +25,11 @@ const tourFrankfurt = asset("articles/dealers-tour-frankfurt-group.jpg");
 const tourRiver = asset("articles/dealers-tour-frankfurt-river.jpg");
 const tourGroup = asset("articles/dealers-tour-europe-group.jpg");
 const tourArcade = asset("articles/dealers-tour-europe-arcade.jpg");
-const itcnVisit = asset("articles/itcn-asia-2023-pavilion-visit.jpg");
 const itcnPavilion = asset("articles/itcn-asia-2023-mobile-pavilion.jpg");
 const zteShanghai = asset("website/service.png");
+/** Stands in for the photos the client has yet to supply. */
+const placeholder = asset("articles/article-placeholder.png");
+const placeholderImage = { src: placeholder, alt: "Siccotel logo: photos for this article are coming soon" };
 
 export type NewsImage = { src: StaticImageData; alt: string; objectPosition?: string };
 
@@ -44,7 +46,10 @@ export type NewsArticle = {
   images: NewsImage[];
 };
 
-/** In display order. Texts come from the client’s Word documents (2 December 2026) and https://siccotel.com/news-media/. */
+/**
+ * In display order: the client’s 17 Word documents (2 December 2026), restored
+ * on 3 December 2026. Six articles show a placeholder until their photos arrive.
+ */
 export const news: NewsArticle[] = [
   {
     slug: "siccotel-chairman-visits-zte-shanghai-rd-center",
@@ -95,7 +100,7 @@ export const news: NewsArticle[] = [
       { heading: "Looking Ahead" },
       "The Dubai leadership meeting marks an exciting step forward in the Siccotel–HMD partnership. With shared ambition, strategic clarity, and a strong foundation already in place, both organizations are poised to enter their next chapter of growth and innovation in Pakistan.",
     ],
-    images: [],
+    images: [placeholderImage],
   },
   {
     slug: "nubia-neo-series-launch-in-pakistan",
@@ -120,7 +125,7 @@ export const news: NewsArticle[] = [
       { heading: "Looking Ahead" },
       "Siccotel’s presence at the nubia Neo Series launch reinforces its ongoing commitment to partnering with innovative global smartphone brands. As the Neo Series rolls out across retail and e-commerce channels in Pakistan, Siccotel remains dedicated to driving strong market reach and delivering cutting-edge mobile experiences to customers across the country.",
     ],
-    images: [],
+    images: [placeholderImage],
   },
   {
     slug: "siccotel-at-infinix-hot-70-series-launch",
@@ -143,7 +148,7 @@ export const news: NewsArticle[] = [
       { heading: "Looking Ahead" },
       "As the Infinix HOT 70 Series makes its way to customers across the country, Siccotel remains dedicated to strengthening brand partnerships, supporting retail channels, and delivering reliable smartphone access across Pakistan.",
     ],
-    images: [],
+    images: [placeholderImage],
   },
   {
     slug: "zong-zte-nubia-and-siccotel-5g-devices",
@@ -173,7 +178,7 @@ export const news: NewsArticle[] = [
       { heading: "Driving Next-Generation Connectivity Forward" },
       "The joint appearance of leadership from Zong, ZTE, nubia, and Siccotel reflects a shared commitment to preparing Pakistan’s mobile market for the 5G era. Together, the partners are setting the stage for greater device innovation, stronger industry cooperation, and improved access to next-generation mobile technology.",
     ],
-    images: [],
+    images: [placeholderImage],
   },
   {
     slug: "jazz-zte-and-siccotel-sign-mou",
@@ -203,7 +208,7 @@ export const news: NewsArticle[] = [
       { heading: "Looking Ahead" },
       "The MoU Signing Ceremony reflects a shared commitment among Jazz, ZTE, and Siccotel to build a stronger, more collaborative future. As the three organizations move forward under this framework, the partnership is positioned to deliver greater value, reliability, and innovation across the market.",
     ],
-    images: [],
+    images: [placeholderImage],
   },
   {
     slug: "siccotel-and-alif-finance-bnpl",
@@ -235,7 +240,7 @@ export const news: NewsArticle[] = [
       { heading: "A Smoother Way to Own a Phone" },
       "With the message “They’re already here — now expect easier access, smarter payments, and zero excuses” and “Better affordability, greater reach, and a smoother way to own the phone!”, the announcement underscores a shared focus on convenience and accessibility. Together, Siccotel and Alif Finance are positioning BNPL as a practical, customer-friendly way to expand smartphone ownership across Pakistan.",
     ],
-    images: [],
+    images: [placeholderImage],
   },
   {
     slug: "transsion-hosts-distributors-from-pakistan",
@@ -431,19 +436,6 @@ export const news: NewsArticle[] = [
     ],
   },
   {
-    slug: "dr-umar-saif-meets-mobile-manufacturers",
-    title: "Dr. Umar Saif Chairs a Meeting with Manufacturers",
-    context: "ITCN Asia 2023",
-    summary:
-      "The IT Minister met mobile manufacturers to address industry challenges and promote “Made in Pakistan” products.",
-    body: [
-      "Dr. Umar Saif met manufacturers to underline the Government’s commitment to the industry’s growth and development, working with them to address industry-specific challenges and create an environment conducive to growth.",
-      "The overarching objective of ITCN Asia 2023 was to strengthen the industry in Pakistan and promote “Made in Pakistan” products globally. The event gave industry players a unique platform to showcase innovative solutions and forge collaborations.",
-      "The Pakistan Phone Manufacturers Association expressed gratitude to all stakeholders for their role in the success of ITCN Asia 2023. With 33 dedicated members, the association is committed to local mobile manufacturing, economic growth and advancing Pakistan’s technological capabilities.",
-    ],
-    images: [{ src: itcnVisit, alt: "Officials visiting a stand in the Mobile Phone Pavilion at ITCN Asia 2023" }],
-  },
-  {
     slug: "promoting-locally-manufactured-products",
     title: "Promoting Locally Manufactured Products",
     context: "ITCN Asia 2023",
@@ -463,20 +455,6 @@ export const news: NewsArticle[] = [
       "Through continued collaboration between the government and private sector, Pakistan’s mobile manufacturing industry can move towards a stronger, more competitive, and globally recognized future.",
     ],
     images: [{ src: itcnPavilion, alt: "Industry representatives at the Mobile Phone Pavilion, ITCN Asia 2023" }],
-  },
-  {
-    slug: "itcn-asia-2023-milestone-for-mobile-manufacturing",
-    title: "ITCN Asia 2023: A Milestone for Mobile Phone Manufacturing in Pakistan",
-    context: "30 August – 2 September 2023",
-    summary:
-      "ITCN Asia 2023 debuted a Mobile Phone Pavilion showcasing Pakistan’s domestic mobile phone manufacturers.",
-    body: [
-      "ITCN Asia 2023, held at the Karachi Expo Centre from 30 August to 2 September 2023, had a significant influence on the promotion of domestic mobile phone manufacturing in Pakistan.",
-      "This year’s exhibition included the debut of the Mobile Phone Pavilion, showcasing the nation’s technological capabilities. One of the most noteworthy aspects was the participation of 13 licence holders who took the stage for the first time — signalling a new era of collaboration and innovation within the Pakistani telecom sector.",
-      "The event also saw the active involvement of 25 local and international brands, including Samsung Mobile, Nokia, Infinix, Vivo, Oppo, Sparx, itel, Tecno and Xiaomi. Their presence underscored their commitment to strengthening Pakistan’s technology industry.",
-      "The event was made possible through the cooperation of the Ministry of Information Technology and the Pakistan Telecommunication Authority.",
-    ],
-    images: [],
   },
 ];
 

@@ -89,8 +89,9 @@ export default async function AssemblyPage() {
           {doc.chairman.photo?.src && (
             <Reveal className="lg:col-span-5">
               <figure>
-                <div className="relative aspect-[4/3] overflow-hidden rounded-[4px] border border-line sm:aspect-[4/5]">
-                  <Image {...fillProps(doc.chairman.photo)} alt={doc.chairman.photo.alt} quality={100} sizes="(min-width: 1024px) 600px, 125vw" className="object-cover object-[50%_15%]" />
+                {/* Round, as the client's portrait is supplied. Kept at most 440px wide: the source is soft, and a larger display shows its pixels. */}
+                <div className="relative mx-auto aspect-square w-full max-w-[18rem] overflow-hidden rounded-full sm:max-w-[27.5rem]">
+                  <Image {...fillProps(doc.chairman.photo)} alt={doc.chairman.photo.alt} placeholder="empty" quality={100} sizes="(min-width: 640px) 440px, 288px" className="object-cover object-[50%_15%]" />
                 </div>
               </figure>
             </Reveal>

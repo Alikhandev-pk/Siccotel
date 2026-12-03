@@ -2,6 +2,7 @@ import { Mail, MapPin } from "lucide-react";
 import Link from "next/link";
 import { getDoc, getSettings } from "@/lib/cms/public";
 import { enquiryHref, enquiryTypes } from "@/content/navigation";
+import { AddressLines } from "@/components/AddressLines";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { PageHero } from "@/components/sections";
 import { SocialIcon, WhatsAppIcon } from "@/components/SocialIcon";
@@ -60,11 +61,7 @@ export default async function ContactPage() {
                   <div>
                     <h3 className="font-semibold">{contact.headOffice.label}</h3>
                     <address className="mt-1 text-[0.9375rem] leading-relaxed not-italic text-ink-soft">
-                      {contact.headOffice.lines.map((l) => (
-                        <span key={l} className="block">
-                          {l}
-                        </span>
-                      ))}
+                      <AddressLines lines={contact.headOffice.lines} />
                     </address>
                   </div>
                 </li>

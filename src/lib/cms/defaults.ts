@@ -21,7 +21,7 @@ import { afterSales, businessActivities } from "@/content/business";
 import type { Article, Banner, CmsImage, DocMap, Product } from "./types";
 
 const telecomLogoLight = asset("logos/siccotel-telecom-logo-light.png");
-const chairman = asset("website/ceo.png");
+const chairman = asset("website/ceo-round.png");
 const factoryExterior = asset("website/siccotel-telecom-factory-exterior.jpg");
 const distributionThumbsUp = asset("website/distribution-trade-show-thumbs-up-enhanced.jpg");
 const retailSmartphones = asset("website/retail-ecommerce-smartphones.png");

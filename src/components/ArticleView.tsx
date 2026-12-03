@@ -61,7 +61,7 @@ export function ArticleView({ article, more }: { article: Published<Article>; mo
             <div className="container-site">
               <figure className="mx-auto max-w-4xl">
                 <div className="overflow-hidden rounded-[4px] border border-line bg-white">
-                  <Image {...imageProps(hero)} alt={hero.alt} priority sizes="(min-width: 1024px) 896px, 100vw" className="h-auto max-h-[42rem] w-full object-contain" />
+                  <Image {...imageProps(hero)} alt={hero.alt} priority quality={90} sizes="(min-width: 1024px) 896px, 100vw" className="h-auto max-h-[42rem] w-full object-contain" />
                 </div>
               </figure>
             </div>
@@ -100,6 +100,7 @@ export function ArticleView({ article, more }: { article: Published<Article>; mo
                   <Image
                     {...imageProps(img)}
                     alt={img.alt}
+                    quality={90}
                     sizes={`(min-width: 1024px) ${Math.round(880 * share)}px, (min-width: 640px) ${Math.round(100 * share)}vw, 100vw`}
                     className="h-auto w-full"
                   />

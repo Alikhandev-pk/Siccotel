@@ -7,7 +7,10 @@ import { ArticleView } from "@/components/ArticleView";
 import { pageMetadata } from "@/lib/site";
 
 export async function generateStaticParams() {
-  return (await getNews()).map((a) => ({ slug: a.slug }));
+  const slugs = (await getNews()).map((a) => ({ slug: a.slug }));
+  // Cache Components needs at least one param, so the build also passes with no
+  // articles. The placeholder matches no article and renders the 404 page.
+  return slugs.length > 0 ? slugs : [{ slug: "__placeholder__" }];
 }
 
 export async function generateMetadata({ params }: PageProps<"/news/[slug]">) {

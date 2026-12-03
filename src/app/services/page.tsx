@@ -127,7 +127,7 @@ function ActivitySection({ activity, index, links }: { activity: ServiceActivity
                     }}
                   />
                 ) : (
-                  <Image {...fillProps(visual.image)} alt={visual.image.alt} sizes="(min-width: 1024px) 470px, 100vw" className="object-cover" />
+                  <Image {...fillProps(visual.image)} alt={visual.image.alt} quality={90} sizes="(min-width: 1536px) 640px, (min-width: 1024px) 42vw, 100vw" className="object-cover" />
                 )}
               </div>
             )}

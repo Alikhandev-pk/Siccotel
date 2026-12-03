@@ -44,8 +44,9 @@ The client asked for these changes. Where they differ from the checklist above, 
 - **ZTE nubia** is listed under “Distribution” on the Partners page, without “Exclusive distributor & strategic partner” or the 2025 announcement line. The journey timeline and the Partners introduction were aligned. ZTE nubia news articles keep the wording the client supplied.
 - **Siccotel Telecom partners:** ZTE nubia replaces Deploy (Assembly, Partners and Services pages).
 - **Text:** the homepage introduction (the Karachi 2001 line was removed), the About introduction, the footer description and the homepage logo strip heading.
-- **Photos:** About, Services (Distribution) and the Chairman’s message use client-supplied files: `about-us.png`, `service.png` and `ceo.png`. The Assembly page uses the homepage assembly-line photo.
+- **Photos:** About, Services (Distribution) and the Chairman’s message use client-supplied files: `about-us.png`, `service.png` and `ceo-round.png`. The Assembly page uses the homepage assembly-line photo.
 - **News:** the client supplied 17 Word documents. Ten replace the text of existing articles (titles, excerpts and bodies; photos unchanged) and seven are new. Excerpts and event labels of the seven new ones were written from their text. Only the ZTE Shanghai article has a photo; the others await photos.
+- **News (3 December 2026):** the 17 articles from the client’s Word documents are the full list. “Dr. Umar Saif Chairs a Meeting with Manufacturers” and “ITCN Asia 2023: A Milestone for Mobile Phone Manufacturing” were removed (their texts are in git commit `67de73f`). The six articles still waiting for photos (Alif Finance, Jazz MoU, Zong 5G, Infinix HOT 70, nubia Neo, HMD Dubai) show `articles/article-placeholder.png`, a Siccotel logo with “Photos coming soon”.
 - **Removed:** visible captions under photos, the Services page client name list, the Partners page start-year footnote and the Apple note.
 
 ---

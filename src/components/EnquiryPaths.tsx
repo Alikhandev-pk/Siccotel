@@ -85,7 +85,7 @@ export function EnquiryPaths({
                 <Link
                   key={t.value}
                   href={enquiryHref(t.value)}
-                  className="group flex flex-col justify-between rounded-xl border border-line bg-white p-5 transition-all duration-200 hover:border-line-strong hover:shadow-[0_4px_20px_-4px_rgba(22,24,27,0.06)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:p-5.5 lg:p-6"
+                  className="group flex flex-col rounded-xl border border-line bg-white p-5 transition-all duration-200 hover:border-line-strong hover:shadow-[0_4px_20px_-4px_rgba(22,24,27,0.06)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:p-5.5 lg:p-6"
                 >
                   <div className="flex items-start justify-between gap-3">
                     {Icon ? (
@@ -105,7 +105,8 @@ export function EnquiryPaths({
                   </div>
                   <div className="mt-4 sm:mt-5">
                     <h3 className="font-display text-base font-bold tracking-tight text-ink transition-colors group-hover:text-brand sm:text-lg">
-                      {t.label}
+                      {/* Keep "/" with the word before it, so a line never starts with it. */}
+                      {t.label.replace(" / ", " / ")}
                     </h3>
                     <p className="mt-1.5 text-xs leading-relaxed text-muted sm:text-[0.875rem]">
                       {t.description}
